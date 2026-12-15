@@ -1,5 +1,237 @@
 [
   {
+    "id": "regra-reel-carro-isencao-18037386302888441",
+    "name": "Reels - Carro Zero com Isenção TEA (PDF + Kit)",
+    "triggerType": "comment",
+    "triggerChannels": [
+      "comment"
+    ],
+    "postScope": "specific",
+    "storyScope": "any",
+    "targetMediaIds": [
+      "18037386302888441"
+    ],
+    "targetStoryIds": [],
+    "matchMode": "whole_word",
+    "wholeWordMatch": true,
+    "exactMessageMatch": false,
+    "keywords": [
+      "direitos",
+      "direito",
+      "carro",
+      "isencao",
+      "isenção",
+      "ipi",
+      "icms",
+      "ipva",
+      "sisen",
+      "laudo",
+      "guia",
+      "passo a passo",
+      "quero",
+      "eu quero"
+    ],
+    "excludeKeywords": [],
+    "twoStepCommentOptIn": true,
+    "twoStepPromptText": "Oi{nome}! 💙 Separei o passo a passo completo da isenção de carro zero no TEA que você pediu!\n\nToque no botão abaixo para liberar tudo aqui no seu Direct:",
+    "twoStepButtonTitle": "📄 Liberar Guia",
+    "replyText": "Aqui está o passo a passo para comprar carro zero com isenção no autismo (mesmo para não condutor), {nome}! 🚗💙\n\n1. Peça o laudo oficial no modelo da Receita Federal (Anexo IX), assinado por médico e psicólogo do SUS ou clínica credenciada.\n2. Protocole gratuitamente o pedido de IPI no sistema SISEN (Gov.br) indicando até 3 motoristas autorizados.\n3. Com a carta de IPI aprovada, peça a isenção estadual de ICMS e IPVA na SEFAZ do seu estado e leve na concessionária.\n\nNo PDF abaixo deixei a lista completa de documentos e a ordem certa dos pedidos:",
+    "linkUrl": "https://www.konverops.tech/guias/carro-zero-isencao.pdf",
+    "buttonTitle": "📄 Baixar Guia PDF",
+    "followUpEnabled": true,
+    "followUpText": "Ah, e se você também quiser apoio prático para a rotina em casa e na escola, o Kit Só Escola Autismo tem mais de 650 páginas prontas para imprimir com quadros visuais, cartões de comunicação e atividades adaptadas. Vale muito a pena dar uma olhada:",
+    "followUpLinkUrl": "https://go.hotmart.com/C53115185V",
+    "followUpButtonTitle": "🧩 Conhecer o Kit",
+    "publicReplyEnabled": true,
+    "publicReplyVariations": [
+      "Acabei de te enviar no Direct! 💙 Dá uma olhadinha na sua caixa de mensagens!",
+      "Enviado no seu Direct com muito carinho! ✨ Olha lá na sua caixa de entrada!",
+      "Te mandei agora mesmo no Direct! 💙 Se não aparecer na aba principal, confere nas Solicitações de Mensagem!"
+    ],
+    "requireFollow": false,
+    "humanTypingDelay": true,
+    "active": true,
+    "priority": 1,
+    "followGateText": "Oi{nome}! 💙 Vi que você ainda não segue o @kit.autismo!\n\nSiga nosso perfil rapidinho e toque no botão abaixo para eu liberar seu acesso gratuitamente aqui no Direct:",
+    "followGateButtonTitle": "✅ Já segui! Liberar",
+    "followGateRetryText": "Oi{nome}! 💙 Ainda não apareceu aqui pra mim que você seguiu o @kit.autismo.\n\nToque em \"Abrir @kit.autismo\", clique em Seguir lá no perfil e depois toque no botão de confirmação abaixo:"
+  },
+  {
+    "id": "regra-reel-viagem-passagens-18360295279223018",
+    "name": "Reels - Viagem com Autista Avião e Ônibus (PDF + Kit)",
+    "triggerType": "comment",
+    "triggerChannels": [
+      "comment"
+    ],
+    "postScope": "specific",
+    "storyScope": "any",
+    "targetMediaIds": [
+      "18360295279223018"
+    ],
+    "targetStoryIds": [],
+    "matchMode": "whole_word",
+    "wholeWordMatch": true,
+    "exactMessageMatch": false,
+    "keywords": [
+      "direitos",
+      "direito",
+      "viagem",
+      "passagem",
+      "passagens",
+      "medif",
+      "aviao",
+      "avião",
+      "passe livre",
+      "onibus",
+      "ônibus",
+      "guia",
+      "passo a passo",
+      "quero",
+      "eu quero"
+    ],
+    "excludeKeywords": [],
+    "twoStepCommentOptIn": true,
+    "twoStepPromptText": "Oi{nome}! 💙 Separei o passo a passo das passagens e do formulário MEDIF que você pediu no Reel!\n\nToque no botão abaixo para liberar tudo aqui no seu Direct:",
+    "twoStepButtonTitle": "📄 Liberar Guia",
+    "replyText": "Aqui está o passo a passo de viagem com autista (avião e ônibus), {nome}! ✈️💙\n\n1. Avião (Resolução ANAC 280/2013): desconto mínimo de 80% na passagem do acompanhante preenchendo o MEDIF com o médico e enviando antes do voo (mínimo de 72h).\n2. Ônibus interestadual (Passe Livre Federal): gratuidade via portal gov.br/passelivre para famílias no critério de renda (até 1 salário mínimo por pessoa).\n3. Aeroporto e rodoviária: prioridade no check-in, raio-x e embarque com a CIPTEA ou laudo.\n\nNo PDF abaixo tem o checklist de viagem e o texto pronto para enviar para a companhia aérea:",
+    "linkUrl": "https://www.konverops.tech/guias/viagem-passagens.pdf",
+    "buttonTitle": "📄 Baixar Guia PDF",
+    "followUpEnabled": true,
+    "followUpText": "Ah, e se você também quiser apoio prático para a rotina em casa e na escola, o Kit Só Escola Autismo tem mais de 650 páginas prontas para imprimir com quadros visuais, cartões de comunicação e atividades adaptadas. Vale muito a pena dar uma olhada:",
+    "followUpLinkUrl": "https://go.hotmart.com/C53115185V",
+    "followUpButtonTitle": "🧩 Conhecer o Kit",
+    "publicReplyEnabled": true,
+    "publicReplyVariations": [
+      "Acabei de te enviar no Direct! 💙 Dá uma olhadinha na sua caixa de mensagens!",
+      "Enviado no seu Direct com muito carinho! ✨ Olha lá na sua caixa de entrada!",
+      "Te mandei agora mesmo no Direct! 💙 Se não aparecer na aba principal, confere nas Solicitações de Mensagem!"
+    ],
+    "requireFollow": false,
+    "humanTypingDelay": true,
+    "active": true,
+    "priority": 1,
+    "followGateText": "Oi{nome}! 💙 Vi que você ainda não segue o @kit.autismo!\n\nSiga nosso perfil rapidinho e toque no botão abaixo para eu liberar seu acesso gratuitamente aqui no Direct:",
+    "followGateButtonTitle": "✅ Já segui! Liberar",
+    "followGateRetryText": "Oi{nome}! 💙 Ainda não apareceu aqui pra mim que você seguiu o @kit.autismo.\n\nToque em \"Abrir @kit.autismo\", clique em Seguir lá no perfil e depois toque no botão de confirmação abaixo:"
+  },
+  {
+    "id": "regra-reel-laudo-permanente-18115962284577170",
+    "name": "Reels - Laudo Permanente Sem Renovação (PDF + Kit)",
+    "triggerType": "comment",
+    "triggerChannels": [
+      "comment"
+    ],
+    "postScope": "specific",
+    "storyScope": "any",
+    "targetMediaIds": [
+      "18115962284577170"
+    ],
+    "targetStoryIds": [],
+    "matchMode": "whole_word",
+    "wholeWordMatch": true,
+    "exactMessageMatch": false,
+    "keywords": [
+      "direitos",
+      "direito",
+      "laudo",
+      "permanente",
+      "renovacao",
+      "renovação",
+      "passo a passo",
+      "guia",
+      "modelo",
+      "quero",
+      "eu quero"
+    ],
+    "excludeKeywords": [],
+    "twoStepCommentOptIn": true,
+    "twoStepPromptText": "Oi{nome}! 💙 Separei o guia completo sobre o laudo permanente e o modelo de protocolo que você pediu no Reel!\n\nToque no botão abaixo para liberar tudo aqui no seu Direct:",
+    "twoStepButtonTitle": "📄 Liberar Guia",
+    "replyText": "Aqui está o passo a passo completo do Laudo Permanente no Autismo, {nome}! 📄💙\n\n1. Na escola, o apoio e o mediador dependem da necessidade do aluno, não da data do laudo (LBI e Nota Técnica 04/2014).\n2. No plano de saúde, podem pedir prescrição médica recente das terapias, mas não anular o diagnóstico nem limitar sessões (RN 539/2022 ANS).\n3. Se recusarem no balcão, peça a negativa por escrito e protocole em 2 vias.\n\nPreparei um PDF visual com o passo a passo completo e o modelo pronto para copiar e protocolar. Toque abaixo para abrir:",
+    "linkUrl": "https://www.konverops.tech/guias/laudo-permanente.pdf",
+    "buttonTitle": "📄 Baixar Guia PDF",
+    "followUpEnabled": true,
+    "followUpText": "Ah, e se você também quiser apoio prático para a rotina em casa e na escola, o Kit Só Escola Autismo tem mais de 650 páginas prontas para imprimir com quadros visuais, cartões de comunicação e atividades adaptadas. Vale muito a pena dar uma olhada:",
+    "followUpLinkUrl": "https://go.hotmart.com/C53115185V",
+    "followUpButtonTitle": "🧩 Conhecer o Kit",
+    "publicReplyEnabled": true,
+    "publicReplyVariations": [
+      "Acabei de te enviar no Direct! 💙 Dá uma olhadinha na sua caixa de mensagens!",
+      "Enviado no seu Direct com muito carinho! ✨ Olha lá na sua caixa de entrada!",
+      "Te mandei agora mesmo no Direct! 💙 Se não aparecer na aba principal, confere nas Solicitações de Mensagem!"
+    ],
+    "requireFollow": false,
+    "humanTypingDelay": true,
+    "active": true,
+    "priority": 1,
+    "followGateText": "Oi{nome}! 💙 Vi que você ainda não segue o @kit.autismo!\n\nSiga nosso perfil rapidinho e toque no botão abaixo para eu liberar seu acesso gratuitamente aqui no Direct:",
+    "followGateButtonTitle": "✅ Já segui! Liberar",
+    "followGateRetryText": "Oi{nome}! 💙 Ainda não apareceu aqui pra mim que você seguiu o @kit.autismo.\n\nToque em \"Abrir @kit.autismo\", clique em Seguir lá no perfil e depois toque no botão de confirmação abaixo:"
+  },
+  {
+    "id": "regra-guia-kit-materiais",
+    "name": "Carrossel/Reels - Kit Só Escola Autismo (KIT)",
+    "triggerType": "comment",
+    "triggerChannels": [
+      "comment",
+      "dm"
+    ],
+    "postScope": "specific",
+    "storyScope": "any",
+    "targetMediaIds": [
+      "17878068234599451",
+      "18129311521922869",
+      "18130169137924574",
+      "17919755163490345",
+      "18120382835593059",
+      "18114158576193839",
+      "18076887068497547",
+      "18038166782911178",
+      "18005532053812427",
+      "18139086958661721",
+      "18650392213048939",
+      "18060380780813990",
+      "18101491973238166",
+      "18104302658404279"
+    ],
+    "targetStoryIds": [],
+    "matchMode": "whole_word",
+    "wholeWordMatch": true,
+    "exactMessageMatch": false,
+    "keywords": [
+      "kit",
+      "materiais",
+      "material",
+      "atividades",
+      "atividade",
+      "link",
+      "quero",
+      "eu quero"
+    ],
+    "excludeKeywords": [],
+    "twoStepCommentOptIn": true,
+    "twoStepPromptText": "Oi{nome}! 💙 Separei o material do Kit Só Escola Autismo que você pediu!\n\nToque no botão abaixo para eu liberar as dicas e o acesso aqui no seu Direct:",
+    "twoStepButtonTitle": "🧩 Liberar Material",
+    "replyText": "Oi{nome}! Aqui estão 3 dicas práticas para começar hoje com atividades adaptadas no TEA: 🧩💙\n\n1. Use 1 atividade curta por vez (5 a 10 minutos), sempre com começo, meio e fim visuais.\n2. Mostre antes um quadro simples com o que vem depois, para reduzir ansiedade e resistência.\n3. Prefira folhas limpas, sem excesso de estímulos e com comandos diretos.\n\nNo Kit Só Escola Autismo você já encontra +650 páginas organizadas e prontas para imprimir. Toque no botão abaixo para conhecer:",
+    "linkUrl": "https://go.hotmart.com/C53115185V",
+    "buttonTitle": "🧩 Acessar o Kit",
+    "followUpEnabled": false,
+    "followUpText": "",
+    "publicReplyEnabled": true,
+    "publicReplyVariations": [
+      "Acabei de te enviar no Direct! 💙 Dá uma olhadinha na sua caixa de mensagens!",
+      "Enviado no seu Direct com muito carinho! ✨ Olha lá na sua caixa de entrada!",
+      "Te mandei agora mesmo no Direct! 💙 Se não aparecer na aba principal, confere nas Solicitações de Mensagem!"
+    ],
+    "requireFollow": false,
+    "humanTypingDelay": true,
+    "active": true,
+    "priority": 1,
+    "followGateText": "Oi{nome}! 💙 Vi que você ainda não segue o @kit.autismo!\n\nSiga nosso perfil rapidinho e toque no botão abaixo para eu liberar seu acesso gratuitamente aqui no Direct:",
+    "followGateButtonTitle": "✅ Já segui! Liberar",
+    "followGateRetryText": "Oi{nome}! 💙 Ainda não apareceu aqui pra mim que você seguiu o @kit.autismo.\n\nToque em \"Abrir @kit.autismo\", clique em Seguir lá no perfil e depois toque no botão de confirmação abaixo:"
+  },
+  {
     "id": "regra-reel-autismo-hereditario-18150385687598270",
     "name": "Reels - Autismo É Hereditário? (GENETICA)",
     "triggerType": "comment",
@@ -43,8 +275,12 @@
     "twoStepPromptText": "Oi{nome}! 💙 Separei o Resumo Científico do estudo do JAMA Psychiatry sobre genética e hereditariedade no autismo!\n\nToque no botão abaixo para liberar o conteúdo completo aqui no seu Direct:",
     "twoStepButtonTitle": "🧬 Liberar Resumo",
     "humanTypingDelay": true,
-    "active": true,
-    "priority": 1
+    "active": false,
+    "priority": 1,
+    "buttonTitle": "Acessar Material",
+    "followGateText": "Oi{nome}! 💙 Vi que você ainda não segue o @kit.autismo!\n\nSiga nosso perfil rapidinho e toque no botão abaixo para eu liberar seu acesso gratuitamente aqui no Direct:",
+    "followGateButtonTitle": "✅ Já segui! Liberar",
+    "followGateRetryText": "Oi{nome}! 💙 Ainda não apareceu aqui pra mim que você seguiu o @kit.autismo.\n\nToque em \"Abrir @kit.autismo\", clique em Seguir lá no perfil e depois toque no botão de confirmação abaixo:"
   },
   {
     "id": "regra-reel-reducao-jornada-17970050325206382",
@@ -94,7 +330,106 @@
     "twoStepButtonTitle": "📄 Liberar Guia Jornada",
     "humanTypingDelay": true,
     "active": true,
-    "priority": 1
+    "priority": 1,
+    "buttonTitle": "Acessar Material",
+    "followGateText": "Oi{nome}! 💙 Vi que você ainda não segue o @kit.autismo!\n\nSiga nosso perfil rapidinho e toque no botão abaixo para eu liberar seu acesso gratuitamente aqui no Direct:",
+    "followGateButtonTitle": "✅ Já segui! Liberar",
+    "followGateRetryText": "Oi{nome}! 💙 Ainda não apareceu aqui pra mim que você seguiu o @kit.autismo.\n\nToque em \"Abrir @kit.autismo\", clique em Seguir lá no perfil e depois toque no botão de confirmação abaixo:"
+  },
+  {
+    "id": "regra-reel-18100341863439207",
+    "name": "Reels - Guia de Rotina Visual e Transições (ROTINA)",
+    "triggerType": "comment",
+    "triggerChannels": [
+      "comment"
+    ],
+    "postScope": "specific",
+    "storyScope": "any",
+    "targetMediaIds": [
+      "18100341863439207"
+    ],
+    "targetStoryIds": [],
+    "matchMode": "whole_word",
+    "wholeWordMatch": true,
+    "keywords": [
+      "rotina",
+      "quero",
+      "eu quero",
+      "guia",
+      "material",
+      "link"
+    ],
+    "excludeKeywords": [],
+    "replyText": "Aqui está o seu Guia de Rotina Visual e Transições, {nome}! 💙\n\n1️⃣ 1. Antecipe a mudança antes da hora de agir\n• ❌ EVITE SURPRESAS BRUSCAS // \"Calça o tênis agora que estamos atrasados!\" gera susto e bloqueio\n• ✅ USE AVISO EM ETAPAS // \"Faltam 5 minutos para guardar os brinquedos e ir para a porta\"\n\n2️⃣ 2. Mostre a sequência em imagens simples\n• ❌ EVITE SÓ FALAR RÁPIDO // Na sobrecarga, o cérebro não processa ordens verbais longas\n• ✅ MOSTRE O QUADRO DE ROTINA // Use figuras: mochila, tênis, porta e carro na ordem\n\n3️⃣ 3. Devolva um pequeno poder de escolha\n• ❌ EVITE IMPOR SEM ACOLHER // Dizer \"é assim e pronto\" aumenta a sensação de perda de controle\n• ✅ OFEREÇA DUAS OPÇÕES // \"Hoje vamos por outra rua: quer levar o carrinho ou o boneco?\"",
+    "followUpEnabled": true,
+    "followUpText": "💙 Salve esta mensagem nos favoritos do Direct para consultar sempre que precisar! Estamos juntos no @kit.autismo! ✨",
+    "publicReplyEnabled": true,
+    "publicReplyVariations": [
+      "Acabei de te enviar no Direct! 💙 Dá uma olhadinha na sua caixa de mensagens!",
+      "Enviado no seu Direct com muito carinho! ✨ Olha lá na sua caixa de entrada!",
+      "Te mandei agora mesmo no Direct! 💙 Se não aparecer na aba principal, confere nas Solicitações de Mensagem!"
+    ],
+    "requireFollow": false,
+    "twoStepCommentOptIn": true,
+    "twoStepPromptText": "Oi{nome}! 💙 Separei o Guia de Rotina Visual e Transições que você pediu no nosso Reel!\n\nToque no botão abaixo para liberar o conteúdo completo aqui no seu Direct:",
+    "twoStepButtonTitle": "📄 Liberar ROTINA",
+    "humanTypingDelay": true,
+    "active": false,
+    "priority": 1,
+    "buttonTitle": "Acessar Material",
+    "followGateText": "Oi{nome}! 💙 Vi que você ainda não segue o @kit.autismo!\n\nSiga nosso perfil rapidinho e toque no botão abaixo para eu liberar seu acesso gratuitamente aqui no Direct:",
+    "followGateButtonTitle": "✅ Já segui! Liberar",
+    "followGateRetryText": "Oi{nome}! 💙 Ainda não apareceu aqui pra mim que você seguiu o @kit.autismo.\n\nToque em \"Abrir @kit.autismo\", clique em Seguir lá no perfil e depois toque no botão de confirmação abaixo:"
+  },
+  {
+    "id": "regra-reel-ecolalia-18133043335616411",
+    "name": "Reels - Ecolalia e Comunicação Funcional (ROTINA)",
+    "triggerType": "comment",
+    "triggerChannels": [
+      "comment"
+    ],
+    "postScope": "specific",
+    "storyScope": "any",
+    "targetMediaIds": [
+      "18133043335616411"
+    ],
+    "targetStoryIds": [],
+    "matchMode": "whole_word",
+    "wholeWordMatch": true,
+    "keywords": [
+      "rotina",
+      "rotinas",
+      "ecolalia",
+      "fala",
+      "comunicacao",
+      "comunicação",
+      "gestalt",
+      "quero",
+      "eu quero",
+      "guia",
+      "material"
+    ],
+    "excludeKeywords": [],
+    "replyText": "Aqui está o seu Guia Prático de Comunicação Funcional e Rotina Visual (Ecolalia / TEA), {nome}! 🧩💙\n\n1️⃣ TRADUZA O CONTEXTO (SEM CORTAR A FALA)\n• A ecolalia é Processamento Gestalt da Linguagem: a criança usa blocos inteiros de som colados à emoção. Nunca diga \"para de repetir\" — observe o que ela quer comunicar naquele momento.\n\n2️⃣ MODELE EM 1ª PESSOA SEM PRESSÃO\n• Em vez de exigir \"fala direito\", valide o sentimento e empreste uma frase curta e natural (\"Vamos brincar juntos!\", \"Que susto esse barulho!\", \"Vamos pegar água agora\").\n\n3️⃣ MENOS PERGUNTAS, MAIS PAUSAS\n• Perguntas diretas geram alta demanda no processamento. Use comentários calmos e dê de 5 a 10 segundos de silêncio acolhedor para seu filho responder.",
+    "followUpEnabled": true,
+    "followUpText": "💬 FRASES PRONTAS PARA MODELAR NO DIA A DIA:\n\n• Quando ele repetir desenho querendo atenção: \"Que legal essa parte! Vamos brincar juntos aqui!\"\n• Quando repetir frase de susto/frustração: \"Foi um barulho forte, né? Eu estou aqui com você.\"\n• Na hora de transição: \"Primeiro guardar o brinquedo ➡️ Depois tomar banho!\"\n\n💙 Salve esta mensagem nos favoritos do Direct para consultar sempre que precisar! Estamos juntos no @kit.autismo! ✨",
+    "publicReplyEnabled": true,
+    "publicReplyVariations": [
+      "Acabei de te enviar no Direct! 💙 Dá uma olhadinha na sua caixa de mensagens!",
+      "Enviado no seu Direct com muito carinho! ✨ Olha lá na sua caixa de entrada!",
+      "Te mandei agora mesmo no Direct! 💙 Se não aparecer na aba principal, confere nas Solicitações de Mensagem!"
+    ],
+    "requireFollow": false,
+    "twoStepCommentOptIn": true,
+    "twoStepPromptText": "Oi{nome}! 💙 Separei o Guia Prático de Comunicação Funcional (Ecolalia) e Rotina Visual que você pediu no nosso Reel!\n\nToque no botão abaixo para liberar o conteúdo completo aqui no seu Direct:",
+    "twoStepButtonTitle": "📄 Liberar Guia Rotina",
+    "humanTypingDelay": true,
+    "active": false,
+    "priority": 1,
+    "buttonTitle": "Acessar Material",
+    "followGateText": "Oi{nome}! 💙 Vi que você ainda não segue o @kit.autismo!\n\nSiga nosso perfil rapidinho e toque no botão abaixo para eu liberar seu acesso gratuitamente aqui no Direct:",
+    "followGateButtonTitle": "✅ Já segui! Liberar",
+    "followGateRetryText": "Oi{nome}! 💙 Ainda não apareceu aqui pra mim que você seguiu o @kit.autismo.\n\nToque em \"Abrir @kit.autismo\", clique em Seguir lá no perfil e depois toque no botão de confirmação abaixo:"
   },
   {
     "id": "regra-reel-direitos-sus-18121114976092883",
@@ -143,8 +478,62 @@
     "twoStepPromptText": "Oi{nome}! 💙 Separei a Lista Completa de Documentos para a Farmácia de Alto Custo + como exigir Terapias pelo SUS quando não há vaga!\n\nToque no botão abaixo para liberar o conteúdo completo aqui no seu Direct:",
     "twoStepButtonTitle": "📄 Liberar Guia SUS",
     "humanTypingDelay": true,
-    "active": true,
-    "priority": 1
+    "active": false,
+    "priority": 1,
+    "buttonTitle": "Acessar Material",
+    "followGateText": "Oi{nome}! 💙 Vi que você ainda não segue o @kit.autismo!\n\nSiga nosso perfil rapidinho e toque no botão abaixo para eu liberar seu acesso gratuitamente aqui no Direct:",
+    "followGateButtonTitle": "✅ Já segui! Liberar",
+    "followGateRetryText": "Oi{nome}! 💙 Ainda não apareceu aqui pra mim que você seguiu o @kit.autismo.\n\nToque em \"Abrir @kit.autismo\", clique em Seguir lá no perfil e depois toque no botão de confirmação abaixo:"
+  },
+  {
+    "id": "regra-reel-festas-fim-de-ano-18132547532493865",
+    "name": "Reels - Festas de Fim de Ano Sem Crise (FESTAS)",
+    "triggerType": "comment",
+    "triggerChannels": [
+      "comment"
+    ],
+    "postScope": "specific",
+    "storyScope": "any",
+    "targetMediaIds": [
+      "18132547532493865"
+    ],
+    "targetStoryIds": [],
+    "matchMode": "whole_word",
+    "wholeWordMatch": true,
+    "keywords": [
+      "festas",
+      "festa",
+      "natal",
+      "ano novo",
+      "ferias",
+      "férias",
+      "checklist",
+      "quero",
+      "eu quero",
+      "guia",
+      "modelo"
+    ],
+    "excludeKeywords": [],
+    "replyText": "Aqui está o seu Checklist Sensorial de Fim de Ano (TEA), {nome}! 🎄💙\n\n1️⃣ PORTO SEGURO ANTES DE CHEGAR\n• Combine com os anfitriões um quarto silencioso onde seu filho possa ir se regular assim que o som ou a agitação subirem.\n• Mochila de regulação: fone abafador, objeto favorito e muda de roupa confortável.\n\n2️⃣ COMIDA SEGURA SEM CULPA\n• Leve os alimentos seguros dele e avise antes que ninguém precisa forçar prato novo, abraço ou foto.\n\n3️⃣ ANTECIPAÇÃO VISUAL (1 DIA ANTES)\n• Mostre fotos da casa e diga quem vai estar lá — e combine a saída antes da exaustão sensorial bater no limite.",
+    "followUpEnabled": true,
+    "followUpText": "💬 MENSAGEM PRONTA PARA ENVIAR AOS PARENTES:\n\n\"Oi pessoal! Para o [Nome] aproveitar a festa bem e tranquilo, vamos levar o lanchinho seguro dele e o fone abafador. Se ele ficar cansado do barulho, a gente vai dar uma passadinha rápida no quarto só pra ele recarregar e já volta, combinado? 💙\"\n\n💙 Salve esta mensagem nos favoritos do Direct para usar no Natal e Ano Novo! Estamos juntos no @kit.autismo! ✨",
+    "publicReplyEnabled": true,
+    "publicReplyVariations": [
+      "Acabei de te enviar no Direct! 💙 Dá uma olhadinha na sua caixa de mensagens!",
+      "Enviado no seu Direct com muito carinho! ✨ Olha lá na sua caixa de entrada!",
+      "Te mandei agora mesmo no Direct! 💙 Se não aparecer na aba principal, confere nas Solicitações de Mensagem!"
+    ],
+    "requireFollow": false,
+    "twoStepCommentOptIn": true,
+    "twoStepPromptText": "Oi{nome}! 💙 Separei o Checklist Sensorial de Fim de Ano + a Mensagem Pronta para enviar aos parentes que você pediu no nosso Reel!\n\nToque no botão abaixo para liberar o conteúdo completo aqui no seu Direct:",
+    "twoStepButtonTitle": "📄 Liberar Checklist",
+    "humanTypingDelay": true,
+    "active": false,
+    "priority": 1,
+    "buttonTitle": "Acessar Material",
+    "followGateText": "Oi{nome}! 💙 Vi que você ainda não segue o @kit.autismo!\n\nSiga nosso perfil rapidinho e toque no botão abaixo para eu liberar seu acesso gratuitamente aqui no Direct:",
+    "followGateButtonTitle": "✅ Já segui! Liberar",
+    "followGateRetryText": "Oi{nome}! 💙 Ainda não apareceu aqui pra mim que você seguiu o @kit.autismo.\n\nToque em \"Abrir @kit.autismo\", clique em Seguir lá no perfil e depois toque no botão de confirmação abaixo:"
   },
   {
     "id": "regra-reel-matricula-escola-17896246458436109",
@@ -181,8 +570,8 @@
     "followUpText": "📋 MODELO PRONTO DE REQUERIMENTO (COPIE E ENVIE POR E-MAIL/WHATSAPP):\n\n\"Solicito formalmente a efetivação da matrícula / disponibilização de apoio escolar sem custo adicional, nos termos do art. 7º da Lei 12.764/12 e art. 28, §1º da Lei 13.146/15 (ADI 5357/STF). Caso haja negativa, solicito manifestação formal por escrito com a justificativa.\"\n\n💙 Salve esta mensagem nos favoritos do Direct para usar na rematrícula! Estamos juntos no @kit.autismo! ✨",
     "publicReplyEnabled": true,
     "publicReplyVariations": [
-      "Acabei de te enviar os artigos da lei e o modelo de requerimento no seu Direct! 💙",
-      "Enviado no seu Direct! ✨ Dá uma olhadinha lá para salvar o modelo antes da rematrícula!",
+      "Acabei de te enviar no Direct! 💙 Dá uma olhadinha na sua caixa de mensagens!",
+      "Enviado no seu Direct com muito carinho! ✨ Olha lá na sua caixa de entrada!",
       "Te mandei agora mesmo no Direct! 💙 Se não aparecer na aba principal, confere nas Solicitações de Mensagem!"
     ],
     "requireFollow": false,
@@ -190,59 +579,12 @@
     "twoStepPromptText": "Oi{nome}! 💙 Separei os artigos da Lei 12.764/12 e da LBI + o Modelo de Requerimento para Matrícula Escolar que você pediu no nosso Reel!\n\nToque no botão abaixo para liberar o conteúdo completo aqui no seu Direct:",
     "twoStepButtonTitle": "📄 Liberar Guia",
     "humanTypingDelay": true,
-    "active": true,
-    "priority": 1
-  },
-  {
-    "id": "regra-reel-ciptea-17955415704312340",
-    "name": "Reels - Carteirinha CIPTEA (3 Benefícios Imediatos)",
-    "triggerType": "comment",
-    "triggerChannels": [
-      "comment"
-    ],
-    "postScope": "specific",
-    "storyScope": "any",
-    "targetMediaIds": [
-      "17955415704312340",
-      "17959283439037313"
-    ],
-    "targetStoryIds": [],
-    "matchMode": "whole_word",
-    "wholeWordMatch": true,
-    "keywords": [
-      "carteirinha",
-      "carteira",
-      "ciptea",
-      "passagem",
-      "aviao",
-      "anac",
-      "desconto",
-      "fila",
-      "prioridade",
-      "meia",
-      "meia entrada",
-      "quero",
-      "eu quero",
-      "guia",
-      "modelo"
-    ],
-    "excludeKeywords": [],
-    "replyText": "Aqui está o seu Guia dos Direitos da Carteirinha do Autista (CIPTEA), {nome}! 🪪💙\n\n1️⃣ FILA PREFERENCIAL SEM EXIGÊNCIA DE LAUDO (LEI 13.977/20)\n• A CIPTEA tem validade nacional e comprova a condição por lei. Nenhum banco, supermercado ou estabelecimento pode exigir laudo com CID quando ela é apresentada!\n\n2️⃣ ATÉ 80% DE DESCONTO EM PASSAGENS AÉREAS (RESOLUÇÃO ANAC Nº 280)\n• O acompanhante do passageiro autista tem desconto de no mínimo 80% na tarifa de voos nacionais em qualquer companhia aérea.\n\n3️⃣ MEIA-ENTRADA DUPLA (LEI 12.933/13 c/c LEI BERENICE PIANA)\n• Autista e seu acompanhante pagam 50% do valor do ingresso em cinemas, parques, teatros e eventos culturais em todo o Brasil.",
-    "followUpEnabled": true,
-    "followUpText": "📋 COMO EMITIR A CIPTEA GRÁTIS NO SEU ESTADO:\n\n1. Acesse o portal do governo do seu estado (ex: Poupatempo em SP, Detran no RJ, ou Secretaria de Desenvolvimento Social do seu estado).\n2. Documentos necessários: RG/Certidão de nascimento da criança, foto 3x4, comprovante de residência e laudo médico com CID-10 (F84) ou CID-11 (6A02).\n3. Emissão gratuita e formato digital ou físico!\n\n✈️ PARA O DESCONTO NA ANAC: Solicite o formulário MEDIF na companhia aérea com até 72h de antecedência do voo.\n\n💙 Salve esta mensagem nos seus favoritos do Direct para consultar sempre! Estamos juntos no @kit.autismo! ✨",
-    "publicReplyEnabled": true,
-    "publicReplyVariations": [
-      "Acabei de te enviar o guia da Carteirinha CIPTEA e os modelos de desconto lá no seu Direct! Dá uma olhadinha 💙",
-      "Separei o passo a passo da CIPTEA e o modelo para a ANAC no seu Direct! 🪪✨",
-      "Enviado no seu Direct! Veja lá as instruções completas para emitir e usar a carteirinha 💙"
-    ],
-    "requireFollow": false,
-    "twoStepCommentOptIn": true,
-    "twoStepPromptText": "Oi{nome}! 💙 Separei o Guia Completo da Carteirinha do Autista (CIPTEA) + Passo a Passo do Desconto da ANAC que você pediu no nosso Reel!\n\nToque no botão abaixo para desbloquear o material completo aqui no seu Direct:",
-    "twoStepButtonTitle": "🪪 Liberar Guia",
-    "humanTypingDelay": true,
-    "active": true,
-    "priority": 1
+    "active": false,
+    "priority": 1,
+    "buttonTitle": "Acessar Material",
+    "followGateText": "Oi{nome}! 💙 Vi que você ainda não segue o @kit.autismo!\n\nSiga nosso perfil rapidinho e toque no botão abaixo para eu liberar seu acesso gratuitamente aqui no Direct:",
+    "followGateButtonTitle": "✅ Já segui! Liberar",
+    "followGateRetryText": "Oi{nome}! 💙 Ainda não apareceu aqui pra mim que você seguiu o @kit.autismo.\n\nToque em \"Abrir @kit.autismo\", clique em Seguir lá no perfil e depois toque no botão de confirmação abaixo:"
   },
   {
     "id": "regra-reel-planos-saude-17915706312536661",
@@ -291,8 +633,12 @@
     "twoStepPromptText": "Oi{nome}! 💙 Separei o Guia das 3 Normas da ANS/STJ + o Modelo de Notificação contra Cortes nos Planos de Saúde que você pediu no nosso Reel!\n\nToque no botão abaixo para desbloquear o conteúdo completo aqui no seu Direct:",
     "twoStepButtonTitle": "📄 Liberar Guia",
     "humanTypingDelay": true,
-    "active": true,
-    "priority": 1
+    "active": false,
+    "priority": 1,
+    "buttonTitle": "Acessar Material",
+    "followGateText": "Oi{nome}! 💙 Vi que você ainda não segue o @kit.autismo!\n\nSiga nosso perfil rapidinho e toque no botão abaixo para eu liberar seu acesso gratuitamente aqui no Direct:",
+    "followGateButtonTitle": "✅ Já segui! Liberar",
+    "followGateRetryText": "Oi{nome}! 💙 Ainda não apareceu aqui pra mim que você seguiu o @kit.autismo.\n\nToque em \"Abrir @kit.autismo\", clique em Seguir lá no perfil e depois toque no botão de confirmação abaixo:"
   },
   {
     "id": "regra-reel-direitos-financeiros-18120804688989974",
@@ -343,8 +689,12 @@
     "twoStepPromptText": "Oi{nome}! 💙 Separei o Guia dos 3 Direitos Financeiros no Autismo + o Checklist de Documentos e Onde Solicitar que você pediu no nosso Reel!\n\nToque no botão abaixo para desbloquear o conteúdo completo aqui no seu Direct:",
     "twoStepButtonTitle": "📄 Liberar Guia",
     "humanTypingDelay": true,
-    "active": true,
-    "priority": 1
+    "active": false,
+    "priority": 1,
+    "buttonTitle": "Acessar Material",
+    "followGateText": "Oi{nome}! 💙 Vi que você ainda não segue o @kit.autismo!\n\nSiga nosso perfil rapidinho e toque no botão abaixo para eu liberar seu acesso gratuitamente aqui no Direct:",
+    "followGateButtonTitle": "✅ Já segui! Liberar",
+    "followGateRetryText": "Oi{nome}! 💙 Ainda não apareceu aqui pra mim que você seguiu o @kit.autismo.\n\nToque em \"Abrir @kit.autismo\", clique em Seguir lá no perfil e depois toque no botão de confirmação abaixo:"
   },
   {
     "id": "regra-reel-escola-pei-18094589849196566",
@@ -393,8 +743,12 @@
     "twoStepPromptText": "Oi{nome}! 💙 Separei o Guia Prático das 3 Adaptações Escolares Obrigatórias + o Modelo de Pedido de PEI que você pediu no nosso Reel!\n\nToque no botão abaixo para desbloquear o conteúdo completo aqui no seu Direct:",
     "twoStepButtonTitle": "📄 Liberar Guia",
     "humanTypingDelay": true,
-    "active": true,
-    "priority": 1
+    "active": false,
+    "priority": 1,
+    "buttonTitle": "Acessar Material",
+    "followGateText": "Oi{nome}! 💙 Vi que você ainda não segue o @kit.autismo!\n\nSiga nosso perfil rapidinho e toque no botão abaixo para eu liberar seu acesso gratuitamente aqui no Direct:",
+    "followGateButtonTitle": "✅ Já segui! Liberar",
+    "followGateRetryText": "Oi{nome}! 💙 Ainda não apareceu aqui pra mim que você seguiu o @kit.autismo.\n\nToque em \"Abrir @kit.autismo\", clique em Seguir lá no perfil e depois toque no botão de confirmação abaixo:"
   },
   {
     "id": "regra-reel-codigo-autismo-18114422954165890",
@@ -439,8 +793,186 @@
     "twoStepPromptText": "Oi{nome}! 💙 Separei o Guia Prático com os 3 Direitos Vitais do Código do Autismo que você pediu no nosso Reel!\n\nToque no botão abaixo para desbloquear o conteúdo completo aqui no seu Direct:",
     "twoStepButtonTitle": "📄 Liberar Guia",
     "humanTypingDelay": true,
+    "active": false,
+    "priority": 1,
+    "buttonTitle": "Acessar Material",
+    "followGateText": "Oi{nome}! 💙 Vi que você ainda não segue o @kit.autismo!\n\nSiga nosso perfil rapidinho e toque no botão abaixo para eu liberar seu acesso gratuitamente aqui no Direct:",
+    "followGateButtonTitle": "✅ Já segui! Liberar",
+    "followGateRetryText": "Oi{nome}! 💙 Ainda não apareceu aqui pra mim que você seguiu o @kit.autismo.\n\nToque em \"Abrir @kit.autismo\", clique em Seguir lá no perfil e depois toque no botão de confirmação abaixo:"
+  },
+  {
+    "id": "regra-guia-escola-protocolo",
+    "name": "Imagem/Reels - Protocolo Escolar Sem Laudo (ESCOLA)",
+    "triggerType": "comment",
+    "triggerChannels": [
+      "comment",
+      "dm"
+    ],
+    "postScope": "specific",
+    "storyScope": "any",
+    "targetMediaIds": [
+      "18173329963461843",
+      "17924220039242285",
+      "17914919364570635",
+      "18082770965738742",
+      "18483183589137986",
+      "18020663573752838",
+      "17898231750439884",
+      "18149203975596580",
+      "17952517605368920",
+      "17899023372684089",
+      "18055906949816298",
+      "18130004122916340",
+      "18118324523624764"
+    ],
+    "keywords": [
+      "escola",
+      "mediador",
+      "acompanhante",
+      "matricula",
+      "matrícula",
+      "protocolo",
+      "laudo",
+      "nota tecnica",
+      "nota técnica"
+    ],
+    "replyText": "Aqui está o seu Modelo de Protocolo Escolar (TEA), {nome}! 📚💙\n\n1️⃣ O QUE A LEI GARANTE (MESMO SEM LAUDO FECHADO)\n• A Nota Técnica nº 04/2014 (MEC) e a LBI (Lei 13.146/2015) proíbem condicionar o apoio escolar ou adaptações à entrega prévia de laudo médico.\n• A escola particular também não pode cobrar taxa extra por mediador ou adaptação (STF, ADI 5357).\n\n2️⃣ COMO PROTOCOLAR NA ESCOLA:\n• Entregue requerimento por escrito em 2 vias (fique com uma protocolada com data e assinatura) ou envie por e-mail oficial.\n• Peça: Avaliação Pedagógica + Plano de Atendimento Educacional Especializado (PEI/AEE) + profissional de apoio quando houver necessidade.\n\n3️⃣ SE A ESCOLA RECUSAR:\n• Peça a negativa por escrito e acione a Secretaria de Educação, o Ministério Público ou a Defensoria Pública.\n\nEstamos juntos no @kit.autismo! ✨",
+    "linkUrl": "",
+    "buttonTitle": "Guia Escolar",
+    "publicReplyEnabled": true,
+    "publicReplyVariations": [
+      "Acabei de te enviar no Direct! 💙 Dá uma olhadinha na sua caixa de mensagens!",
+      "Enviado no seu Direct com muito carinho! ✨ Olha lá na sua caixa de entrada!",
+      "Te mandei agora mesmo no Direct! 💙 Se não aparecer na aba principal, confere nas Solicitações de Mensagem!"
+    ],
     "active": true,
-    "priority": 1
+    "priority": 1,
+    "matchMode": "contains",
+    "followGateText": "Oi{nome}! 💙 Vi que você ainda não segue o @kit.autismo!\n\nSiga nosso perfil rapidinho e toque no botão abaixo para eu liberar seu acesso gratuitamente aqui no Direct:",
+    "followGateButtonTitle": "✅ Já segui! Liberar",
+    "followGateRetryText": "Oi{nome}! 💙 Ainda não apareceu aqui pra mim que você seguiu o @kit.autismo.\n\nToque em \"Abrir @kit.autismo\", clique em Seguir lá no perfil e depois toque no botão de confirmação abaixo:",
+    "twoStepPromptText": "Oi{nome}! 💙 Separei o protocolo escolar que você pediu no nosso post!\n\nToque no botão abaixo para eu liberar o passo a passo aqui no seu Direct:",
+    "twoStepButtonTitle": "📄 Liberar Guia",
+    "humanTypingDelay": true,
+    "twoStepCommentOptIn": true,
+    "followUpEnabled": true,
+    "followUpText": "Ah, e se você também quiser apoio prático para a rotina em casa e na escola, o Kit Só Escola Autismo tem mais de 650 páginas prontas para imprimir com quadros visuais, cartões de comunicação e atividades adaptadas. Vale muito a pena dar uma olhada:",
+    "followUpLinkUrl": "https://go.hotmart.com/C53115185V",
+    "followUpButtonTitle": "🧩 Conhecer o Kit"
+  },
+  {
+    "id": "regra-guia-bpc-loas",
+    "name": "Imagem/Reels - Cálculo do BPC/LOAS (BPC)",
+    "triggerType": "comment",
+    "triggerChannels": [
+      "comment",
+      "dm"
+    ],
+    "postScope": "specific",
+    "storyScope": "any",
+    "targetMediaIds": [
+      "18121250363118712",
+      "18129952655004825",
+      "17942439381122295",
+      "18126990574968385",
+      "18141058864576993",
+      "18124271471286926",
+      "17964578907269087",
+      "18003140682042451"
+    ],
+    "keywords": [
+      "bpc",
+      "loas",
+      "inss",
+      "beneficio",
+      "benefício",
+      "renda",
+      "cadunico",
+      "cadúnico"
+    ],
+    "replyText": "Aqui está o seu Guia Rápido do BPC/LOAS no Autismo, {nome}! 💙📋\n\n1️⃣ O QUE NÃO ENTRA NA CONTA DA RENDA FAMILIAR:\n• Outro BPC/LOAS recebido na mesma casa;\n• Bolsa Família e auxílios temporários;\n• Aposentadoria de até 1 salário mínimo de idoso (65+);\n• Remuneração de estágio ou Jovem Aprendiz.\n\n2️⃣ COMO PEDIR SEM ADVOGADO:\n• Mantenha o CadÚnico atualizado no CRAS (a cada 2 anos);\n• Reúna laudos médicos, relatórios de terapias e comprovantes de despesas com saúde;\n• Protocole pelo app ou site Meu INSS (Benefício Assistencial à Pessoa com Deficiência).\n\nEstamos juntos no @kit.autismo! ✨",
+    "linkUrl": "",
+    "buttonTitle": "Guia BPC/LOAS",
+    "publicReplyEnabled": true,
+    "publicReplyVariations": [
+      "Acabei de te enviar no Direct! 💙 Dá uma olhadinha na sua caixa de mensagens!",
+      "Enviado no seu Direct com muito carinho! ✨ Olha lá na sua caixa de entrada!",
+      "Te mandei agora mesmo no Direct! 💙 Se não aparecer na aba principal, confere nas Solicitações de Mensagem!"
+    ],
+    "active": true,
+    "priority": 2,
+    "matchMode": "contains",
+    "followGateText": "Oi{nome}! 💙 Vi que você ainda não segue o @kit.autismo!\n\nSiga nosso perfil rapidinho e toque no botão abaixo para eu liberar seu acesso gratuitamente aqui no Direct:",
+    "followGateButtonTitle": "✅ Já segui! Liberar",
+    "followGateRetryText": "Oi{nome}! 💙 Ainda não apareceu aqui pra mim que você seguiu o @kit.autismo.\n\nToque em \"Abrir @kit.autismo\", clique em Seguir lá no perfil e depois toque no botão de confirmação abaixo:",
+    "twoStepPromptText": "Oi{nome}! 💙 Separei o guia do BPC/LOAS que você pediu no nosso post!\n\nToque no botão abaixo para eu liberar o conteúdo completo aqui no seu Direct:",
+    "twoStepButtonTitle": "📄 Liberar Guia",
+    "humanTypingDelay": true,
+    "twoStepCommentOptIn": true,
+    "followUpEnabled": true,
+    "followUpText": "Ah, e se você também quiser apoio prático para a rotina em casa e na escola, o Kit Só Escola Autismo tem mais de 650 páginas prontas para imprimir com quadros visuais, cartões de comunicação e atividades adaptadas. Vale muito a pena dar uma olhada:",
+    "followUpLinkUrl": "https://go.hotmart.com/C53115185V",
+    "followUpButtonTitle": "🧩 Conhecer o Kit"
+  },
+  {
+    "id": "regra-guia-direitos-geral",
+    "name": "Geral - Guia Prático de Direitos (DIREITOS)",
+    "triggerType": "comment",
+    "triggerChannels": [
+      "comment",
+      "dm"
+    ],
+    "postScope": "specific",
+    "storyScope": "any",
+    "targetMediaIds": [
+      "18000717939042092",
+      "18116745367892253",
+      "18418323370091053",
+      "18224344948343373",
+      "18137116540773600",
+      "18105330011397209",
+      "18092007044709638",
+      "18153635065549139",
+      "18129547046478801",
+      "18100946141662270",
+      "18226238320343223",
+      "17960459679340198",
+      "17929818684448642",
+      "18110596520643100"
+    ],
+    "keywords": [
+      "direitos",
+      "direito",
+      "guia",
+      "lbi",
+      "cipatea",
+      "passe livre"
+    ],
+    "replyText": "Aqui está o resumo dos principais Direitos no Autismo, {nome}! 💙⚖️\n\n1️⃣ ESCOLA (LBI + Nota Técnica 04/2014): direito a adaptação curricular, avaliação diferenciada e mediador sem cobrança extra.\n2️⃣ SAÚDE (Lei 12.764/12): terapias multiprofissionais (Fono, TO, Psico) e medicamentos pelo SUS ou plano de saúde.\n3️⃣ BPC / LOAS: 1 salário mínimo mensal para famílias dentro do critério de renda (com deduções legais).\n4️⃣ CIPTEA & PRIORIDADE (Lei 13.977/20): atendimento prioritário e descontos/gratuidades de viagem conforme regras estaduais e interestaduais.\n\nEstamos juntos no @kit.autismo! ✨",
+    "linkUrl": "",
+    "buttonTitle": "Acessar Material",
+    "publicReplyEnabled": true,
+    "publicReplyVariations": [
+      "Acabei de te enviar no Direct! 💙 Dá uma olhadinha na sua caixa de mensagens!",
+      "Enviado no seu Direct com muito carinho! ✨ Olha lá na sua caixa de entrada!",
+      "Te mandei agora mesmo no Direct! 💙 Se não aparecer na aba principal, confere nas Solicitações de Mensagem!"
+    ],
+    "active": true,
+    "priority": 3,
+    "matchMode": "contains",
+    "followGateText": "Oi{nome}! 💙 Vi que você ainda não segue o @kit.autismo!\n\nSiga nosso perfil rapidinho e toque no botão abaixo para eu liberar seu acesso gratuitamente aqui no Direct:",
+    "followGateButtonTitle": "✅ Já segui! Liberar",
+    "followGateRetryText": "Oi{nome}! 💙 Ainda não apareceu aqui pra mim que você seguiu o @kit.autismo.\n\nToque em \"Abrir @kit.autismo\", clique em Seguir lá no perfil e depois toque no botão de confirmação abaixo:",
+    "twoStepPromptText": "Oi{nome}! 💙 Separei o guia de direitos que você pediu no nosso post!\n\nToque no botão abaixo para eu liberar o material aqui no seu Direct:",
+    "twoStepButtonTitle": "📄 Liberar Guia",
+    "humanTypingDelay": true,
+    "exactMessageMatch": false,
+    "wholeWordMatch": false,
+    "twoStepCommentOptIn": true,
+    "followUpEnabled": true,
+    "followUpText": "Ah, e se você também quiser apoio prático para a rotina em casa e na escola, o Kit Só Escola Autismo tem mais de 650 páginas prontas para imprimir com quadros visuais, cartões de comunicação e atividades adaptadas. Vale muito a pena dar uma olhada:",
+    "followUpLinkUrl": "https://go.hotmart.com/C53115185V",
+    "followUpButtonTitle": "🧩 Conhecer o Kit"
   },
   {
     "id": "regra-enquete-story-abc",
