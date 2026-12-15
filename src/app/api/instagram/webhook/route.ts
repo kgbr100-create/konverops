@@ -187,7 +187,21 @@ async function deliverRuleOrFollowGate(
   // Se houver mensagem complementar de Follow-Up configurada (OpenReply followUpEnabled)
   if (res.success && rule.followUpEnabled && rule.followUpText?.trim()) {
     const followUpMsg = personalizeMessageText(rule.followUpText.trim(), profile);
-    const followUpRes = await sendDirectMessage(senderId, followUpMsg);
+    const followUpBtnTitle = (rule.followUpButtonTitle || 'Conhecer o Kit').slice(0, 20);
+    const followUpButtons = rule.followUpLinkUrl
+      ? [{ type: 'web_url' as const, title: followUpBtnTitle, url: rule.followUpLinkUrl }]
+      : undefined;
+    const followUpRes = await sendDirectMessage(
+      senderId,
+      followUpMsg,
+      rule.followUpLinkUrl
+        ? {
+            buttons: followUpButtons,
+            linkUrl: rule.followUpLinkUrl,
+            buttonTitle: followUpBtnTitle,
+          }
+        : undefined
+    );
     appendConversationMessage({
       userKey: profile?.username || senderId,
       igUserId: senderId,
@@ -195,6 +209,7 @@ async function deliverRuleOrFollowGate(
       name: profile?.name || profile?.firstName,
       sender: 'bot',
       text: followUpMsg,
+      buttons: followUpButtons,
       ruleId: rule.id,
       ruleName: `${rule.name} (Complemento)`,
       channel: 'dm',
@@ -275,7 +290,18 @@ async function handlePostbackPayload(
 
     if (res.success && rule.followUpEnabled && rule.followUpText?.trim()) {
       const followUpMsg = personalizeMessageText(rule.followUpText.trim(), profile);
-      await sendDirectMessage(senderId, followUpMsg);
+      const followUpBtnTitle = (rule.followUpButtonTitle || 'Conhecer o Kit').slice(0, 20);
+      await sendDirectMessage(
+        senderId,
+        followUpMsg,
+        rule.followUpLinkUrl
+          ? {
+              buttons: [{ type: 'web_url', title: followUpBtnTitle, url: rule.followUpLinkUrl }],
+              linkUrl: rule.followUpLinkUrl,
+              buttonTitle: followUpBtnTitle,
+            }
+          : undefined
+      );
     }
 
     await setUserWelcomeCooldown(senderId);
