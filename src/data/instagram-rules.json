@@ -284,7 +284,7 @@
   },
   {
     "id": "regra-reel-reducao-jornada-17970050325206382",
-    "name": "Reels - Redução de Jornada Sem Cortar Salário (JORNADA)",
+    "name": "Reels - Redução de Jornada Sem Cortar Salário (PDF + Kit)",
     "triggerType": "comment",
     "triggerChannels": [
       "comment"
@@ -315,9 +315,9 @@
       "direitos"
     ],
     "excludeKeywords": [],
-    "replyText": "Aqui está o seu Guia de Redução de Jornada Sem Cortar Salário (TEA), {nome}! ⏰💙\n\n1️⃣ SERVIDOR PÚBLICO FEDERAL (LEI Nº 13.370/2016)\n• Direito a horário especial sem redução de salário e sem necessidade de compensação de horas (art. 98, §3º da Lei 8.112/90), mediante comprovação por junta médica oficial.\n\n2️⃣ SERVIDORES ESTADUAIS E MUNICIPAIS (STF — TEMA 1097)\n• O Supremo Tribunal Federal decidiu que estados e municípios devem conceder redução de até 50% da carga horária sem corte salarial, mesmo sem lei local.\n\n3️⃣ CARTEIRA ASSINADA (CLT)\n• Ainda não há lei automática no setor privado, mas juízes trabalhistas já têm concedido redução de jornada com base na Convenção da ONU (Decreto 6.949/09) e prioridade absoluta da criança.",
+    "replyText": "Aqui está o passo a passo da Redução de Jornada Sem Cortar Salário no Autismo, {nome}! ⏰💙\n\n1. Servidor público federal (Lei 13.370/2016): direito a horário especial sem desconto no salário nem compensação de horas, via junta médica oficial.\n2. Servidores estaduais e municipais (STF, Tema 1097): o Supremo garantiu aplicação da mesma regra (até 50% de redução sem corte salarial), mesmo sem lei local.\n3. Carteira assinada (CLT): protocole pedido formal por escrito no RH; quando há negativa, a Justiça do Trabalho tem concedido com base na Convenção da ONU.\n\nNo PDF abaixo você encontra o checklist completo de documentos e o modelo pronto de requerimento para protocolar:",
     "followUpEnabled": true,
-    "followUpText": "📋 DOCUMENTOS PARA ORGANIZAR ANTES DE PROTOCOLAR:\n\n1. Laudo médico atualizado com CID e indicação da necessidade de acompanhamento nas terapias;\n2. Declaração da clínica com os dias e horários fixos das sessões;\n3. Requerimento formal sempre protocolado POR ESCRITO no RH ou órgão público.\n\n💙 Salve esta mensagem nos favoritos do Direct para consultar quando precisar! Estamos juntos no @kit.autismo! ✨",
+    "followUpText": "Ah, e se você também quiser apoio prático para a rotina em casa e na escola, o Kit Só Escola Autismo tem mais de 650 páginas prontas para imprimir com quadros visuais, cartões de comunicação e atividades adaptadas. Vale muito a pena dar uma olhada:",
     "publicReplyEnabled": true,
     "publicReplyVariations": [
       "Acabei de te enviar no Direct! 💙 Dá uma olhadinha na sua caixa de mensagens!",
@@ -326,15 +326,18 @@
     ],
     "requireFollow": false,
     "twoStepCommentOptIn": true,
-    "twoStepPromptText": "Oi{nome}! 💙 Separei o Guia de Redução de Jornada Sem Cortar Salário (Lei 13.370/16, Tema 1097 do STF e CLT) + a lista de documentos!\n\nToque no botão abaixo para liberar o conteúdo completo aqui no seu Direct:",
-    "twoStepButtonTitle": "📄 Liberar Guia Jornada",
+    "twoStepPromptText": "Oi{nome}! 💙 Separei o guia de redução de jornada no TEA com o modelo de requerimento que você pediu!\n\nToque no botão abaixo para liberar tudo aqui no seu Direct:",
+    "twoStepButtonTitle": "📄 Liberar Guia",
     "humanTypingDelay": true,
     "active": true,
     "priority": 1,
-    "buttonTitle": "Acessar Material",
+    "buttonTitle": "📄 Baixar Guia PDF",
     "followGateText": "Oi{nome}! 💙 Vi que você ainda não segue o @kit.autismo!\n\nSiga nosso perfil rapidinho e toque no botão abaixo para eu liberar seu acesso gratuitamente aqui no Direct:",
     "followGateButtonTitle": "✅ Já segui! Liberar",
-    "followGateRetryText": "Oi{nome}! 💙 Ainda não apareceu aqui pra mim que você seguiu o @kit.autismo.\n\nToque em \"Abrir @kit.autismo\", clique em Seguir lá no perfil e depois toque no botão de confirmação abaixo:"
+    "followGateRetryText": "Oi{nome}! 💙 Ainda não apareceu aqui pra mim que você seguiu o @kit.autismo.\n\nToque em \"Abrir @kit.autismo\", clique em Seguir lá no perfil e depois toque no botão de confirmação abaixo:",
+    "linkUrl": "https://www.konverops.tech/guias/reducao-jornada.pdf",
+    "followUpLinkUrl": "https://go.hotmart.com/C53115185V",
+    "followUpButtonTitle": "🧩 Conhecer o Kit"
   },
   {
     "id": "regra-reel-18100341863439207",
@@ -838,7 +841,7 @@
     ],
     "replyText": "Aqui está o seu Modelo de Protocolo Escolar (TEA), {nome}! 📚💙\n\n1️⃣ O QUE A LEI GARANTE (MESMO SEM LAUDO FECHADO)\n• A Nota Técnica nº 04/2014 (MEC) e a LBI (Lei 13.146/2015) proíbem condicionar o apoio escolar ou adaptações à entrega prévia de laudo médico.\n• A escola particular também não pode cobrar taxa extra por mediador ou adaptação (STF, ADI 5357).\n\n2️⃣ COMO PROTOCOLAR NA ESCOLA:\n• Entregue requerimento por escrito em 2 vias (fique com uma protocolada com data e assinatura) ou envie por e-mail oficial.\n• Peça: Avaliação Pedagógica + Plano de Atendimento Educacional Especializado (PEI/AEE) + profissional de apoio quando houver necessidade.\n\n3️⃣ SE A ESCOLA RECUSAR:\n• Peça a negativa por escrito e acione a Secretaria de Educação, o Ministério Público ou a Defensoria Pública.\n\nEstamos juntos no @kit.autismo! ✨",
     "linkUrl": "",
-    "buttonTitle": "Guia Escolar",
+    "buttonTitle": "Acessar Material",
     "publicReplyEnabled": true,
     "publicReplyVariations": [
       "Acabei de te enviar no Direct! 💙 Dá uma olhadinha na sua caixa de mensagens!",
@@ -892,7 +895,7 @@
     ],
     "replyText": "Aqui está o seu Guia Rápido do BPC/LOAS no Autismo, {nome}! 💙📋\n\n1️⃣ O QUE NÃO ENTRA NA CONTA DA RENDA FAMILIAR:\n• Outro BPC/LOAS recebido na mesma casa;\n• Bolsa Família e auxílios temporários;\n• Aposentadoria de até 1 salário mínimo de idoso (65+);\n• Remuneração de estágio ou Jovem Aprendiz.\n\n2️⃣ COMO PEDIR SEM ADVOGADO:\n• Mantenha o CadÚnico atualizado no CRAS (a cada 2 anos);\n• Reúna laudos médicos, relatórios de terapias e comprovantes de despesas com saúde;\n• Protocole pelo app ou site Meu INSS (Benefício Assistencial à Pessoa com Deficiência).\n\nEstamos juntos no @kit.autismo! ✨",
     "linkUrl": "",
-    "buttonTitle": "Guia BPC/LOAS",
+    "buttonTitle": "Acessar Material",
     "publicReplyEnabled": true,
     "publicReplyVariations": [
       "Acabei de te enviar no Direct! 💙 Dá uma olhadinha na sua caixa de mensagens!",
@@ -945,7 +948,7 @@
       "direito",
       "guia",
       "lbi",
-      "cipatea",
+      "ciptea",
       "passe livre"
     ],
     "replyText": "Aqui está o resumo dos principais Direitos no Autismo, {nome}! 💙⚖️\n\n1️⃣ ESCOLA (LBI + Nota Técnica 04/2014): direito a adaptação curricular, avaliação diferenciada e mediador sem cobrança extra.\n2️⃣ SAÚDE (Lei 12.764/12): terapias multiprofissionais (Fono, TO, Psico) e medicamentos pelo SUS ou plano de saúde.\n3️⃣ BPC / LOAS: 1 salário mínimo mensal para famílias dentro do critério de renda (com deduções legais).\n4️⃣ CIPTEA & PRIORIDADE (Lei 13.977/20): atendimento prioritário e descontos/gratuidades de viagem conforme regras estaduais e interestaduais.\n\nEstamos juntos no @kit.autismo! ✨",
