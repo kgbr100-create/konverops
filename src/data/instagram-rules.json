@@ -1,5 +1,58 @@
 [
   {
+    "id": "regra-reel-tarifa-social-luz-18095237111260164",
+    "name": "Reels - Tarifa Social Conta de Luz TEA (PDF + Kit)",
+    "triggerType": "comment",
+    "triggerChannels": [
+      "comment"
+    ],
+    "postScope": "specific",
+    "storyScope": "any",
+    "targetMediaIds": [
+      "18095237111260164"
+    ],
+    "targetStoryIds": [],
+    "matchMode": "whole_word",
+    "wholeWordMatch": true,
+    "keywords": [
+      "luz",
+      "energia",
+      "conta",
+      "conta de luz",
+      "tarifa",
+      "tarifa social",
+      "desconto",
+      "guia",
+      "documentos",
+      "quero",
+      "eu quero"
+    ],
+    "excludeKeywords": [],
+    "replyText": "Aqui está o passo a passo da Tarifa Social de Energia Elétrica no autismo, {nome}! 💡💙\n\n1. Pelas Leis 12.212/2010 e 15.235/2025, famílias beneficiárias têm 100% de desconto nos primeiros 80 kWh por mês (pagando apenas o excedente e tributos como iluminação pública).\n2. Tem direito quem recebe BPC/LOAS na residência ou está no CadÚnico com renda mensal de até meio salário mínimo por pessoa.\n3. A conta não precisa estar no nome da pessoa autista e, com o CadÚnico em dia, o desconto costuma ser automático. Se não vier na fatura, peça direto na distribuidora com CPF, última conta e NIS/BPC.\n\nNo PDF abaixo deixei a lista completa de documentos e a mensagem pronta para mandar no WhatsApp da distribuidora:",
+    "linkUrl": "https://www.konverops.tech/guias/desconto-conta-luz.pdf",
+    "buttonTitle": "📄 Baixar Guia PDF",
+    "followUpEnabled": true,
+    "followUpText": "Ah, e se você também quiser apoio prático em casa todos os dias, o Kit Só Escola Autismo tem mais de 650 páginas prontas para imprimir com 12 cadernos lúdicos e 5 bônus (coordenação motora, vogais, alfabeto, emoções e raciocínio lógico). Vale a pena dar uma olhada:",
+    "followUpLinkUrl": "https://go.hotmart.com/C53115185V",
+    "followUpButtonTitle": "🧩 Conhecer o Kit",
+    "publicReplyEnabled": true,
+    "publicReplyVariations": [
+      "Acabei de te enviar no Direct! 💙 Dá uma olhadinha na sua caixa de mensagens!",
+      "Enviado no seu Direct com muito carinho! ✨ Olha lá na sua caixa de entrada!",
+      "Te mandei agora mesmo no Direct! 💙 Se não aparecer na aba principal, confere nas Solicitações de Mensagem!"
+    ],
+    "requireFollow": false,
+    "twoStepCommentOptIn": true,
+    "twoStepPromptText": "Oi{nome}! 💙 Separei o guia da Tarifa Social na conta de luz com a lista de documentos que você pediu no Reel!\n\nToque no botão abaixo para liberar tudo aqui no seu Direct:",
+    "twoStepButtonTitle": "📄 Liberar Guia",
+    "humanTypingDelay": true,
+    "active": true,
+    "priority": 1,
+    "followGateText": "Oi{nome}! 💙 Vi que você ainda não segue o @kit.autismo!\n\nSiga nosso perfil rapidinho e toque no botão abaixo para eu liberar seu acesso gratuitamente aqui no Direct:",
+    "followGateButtonTitle": "✅ Já segui! Liberar",
+    "followGateRetryText": "Oi{nome}! 💙 Ainda não apareceu aqui pra mim que você seguiu o @kit.autismo.\n\nToque em \"Abrir @kit.autismo\", clique em Seguir lá no perfil e depois toque no botão de confirmação abaixo:"
+  },
+  {
     "id": "regra-reel-plano-terapias-18366718438220309",
     "name": "Reels - Plano de Saúde Limitou Terapias (PDF + Kit)",
     "triggerType": "comment",
@@ -257,7 +310,8 @@
       "17935725459427184",
       "17873468025661435",
       "17930219940444488",
-      "18119871902125392"
+      "18119871902125392",
+      "18141577295498138"
     ],
     "targetStoryIds": [],
     "matchMode": "whole_word",
@@ -1009,7 +1063,9 @@
       "17960459679340198",
       "17929818684448642",
       "18110596520643100",
-      "17923104813508869"
+      "17923104813508869",
+      "18134537437694429",
+      "18113031752359202"
     ],
     "keywords": [
       "direitos",
